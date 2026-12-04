@@ -65,6 +65,6 @@ I build modern, high-performance interfaces and the APIs behind them.
 
 <div align="center">
 
-<img src="https://ghstats.dev/api/card?username=RubenMRDev&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+<img src="./assets/stats.svg" alt="GitHub Stats" />
 
 </div>
