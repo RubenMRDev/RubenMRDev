@@ -65,6 +65,6 @@ I build modern, high-performance interfaces and the APIs behind them.
 
 <div align="center">
 
-<img height="150" src="https://github-readme-stats.vercel.app/api?username=RubenMRDev&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&hide=issues" alt="GitHub Stats" />
+<img src="https://ghstats.dev/api/card?username=RubenMRDev&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
 
 </div>
