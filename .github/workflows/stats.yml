@@ -20,18 +20,21 @@ concurrency:
 jobs:
   stats:
     runs-on: ubuntu-latest
+    env:
+      # The stats card is only regenerated here when a personal token is set:
+      # GITHUB_TOKEN only sees public data. Otherwise it is updated locally with
+      #   GITHUB_TOKEN=$(gh auth token) node .github/scripts/stats.mjs
+      GH_STATS_TOKEN: ${{ secrets.GH_STATS_TOKEN }}
     steps:
       - uses: actions/checkout@v4
 
       - uses: actions/setup-node@v4
+        if: env.GH_STATS_TOKEN != ''
         with:
           node-version: 22
 
       - name: Generate assets/stats.svg
-        env:
-          # Optional: a personal token (secret GH_STATS_TOKEN) also counts private repos.
-          GH_STATS_TOKEN: ${{ secrets.GH_STATS_TOKEN }}
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        if: env.GH_STATS_TOKEN != ''
         run: node .github/scripts/stats.mjs ${{ github.repository_owner }}
 
       - name: Generate contribution snake
