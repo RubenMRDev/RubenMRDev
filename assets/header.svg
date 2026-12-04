@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="t d">
+  <title id="t">Rubén Martín Ruiz</title>
+  <desc id="d">Fullstack Developer. React, React Native, TypeScript and PHP.</desc>
+  <defs>
+    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#70a5fd"/>
+      <stop offset="50%" stop-color="#bf91f3"/>
+      <stop offset="100%" stop-color="#38bdae"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-0.3 0; 0.3 0; -0.3 0" dur="10s" repeatCount="indefinite"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#bf91f3" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#bf91f3" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#38bdae" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#38bdae" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#2a2e45"/>
+    </pattern>
+    <clipPath id="card"><rect width="1200" height="320" rx="16"/></clipPath>
+  </defs>
+  <style>
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Ubuntu, sans-serif; }
+    .mono { font-family: 'Cascadia Code', 'JetBrains Mono', Consolas, 'SFMono-Regular', Menlo, monospace; }
+    .hi { font-size: 15px; letter-spacing: .25em; fill: #7a83a8; }
+    .name { font-size: 60px; font-weight: 700; fill: url(#name); }
+    .role { font-size: 24px; font-weight: 500; fill: #c0caf5; }
+    .tag { font-size: 14px; fill: #7a83a8; }
+    .prompt { font-size: 15px; fill: #38bdae; }
+    .cmd { font-size: 15px; fill: #c0caf5; }
+    .out { font-size: 15px; fill: #7a83a8; }
+    .hl { fill: #bf91f3; }
+
+    .in { opacity: 0; animation: in .7s ease-out forwards; }
+    @keyframes in { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+
+    .r { opacity: 0; animation: cycle 12s ease-in-out infinite; }
+    .r2 { animation-delay: 3s; } .r3 { animation-delay: 6s; } .r4 { animation-delay: 9s; }
+    @keyframes cycle {
+      0% { opacity: 0; transform: translateY(12px); }
+      4%, 21% { opacity: 1; transform: none; }
+      25%, 100% { opacity: 0; transform: translateY(-12px); }
+    }
+
+    .line { opacity: 0; animation: in .4s ease-out forwards; }
+    .caret { animation: blink 1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+
+    .float { animation: float 9s ease-in-out infinite; }
+    .float2 { animation: float 11s ease-in-out infinite reverse; }
+    @keyframes float { 50% { transform: translate(18px, -14px); } }
+
+    @media (prefers-reduced-motion: reduce) {
+      .in, .line { animation: none; opacity: 1; }
+      .r { animation: none; } .r1 { opacity: 1; }
+      .float, .float2, .caret { animation: none; }
+    }
+  </style>
+
+  <g clip-path="url(#card)">
+    <rect width="1200" height="320" fill="#1a1b27"/>
+    <rect width="1200" height="320" fill="url(#dots)"/>
+    <circle class="float" cx="980" cy="40" r="260" fill="url(#glowA)"/>
+    <circle class="float2" cx="140" cy="330" r="240" fill="url(#glowB)"/>
+  </g>
+  <rect x=".5" y=".5" width="1199" height="319" rx="16" fill="none" stroke="#2a2e45"/>
+
+  <!-- Left: name and rotating role -->
+  <g transform="translate(64, 0)">
+    <text class="mono hi in" x="0" y="96">HI THERE, I'M</text>
+    <text class="sans name in" x="0" y="160" style="animation-delay:.15s">Rubén Martín Ruiz</text>
+
+    <g class="sans role" transform="translate(0, 212)">
+      <text class="r r1" x="0" y="0">Fullstack Developer <tspan class="hl">·</tspan> React &amp; TypeScript</text>
+      <text class="r r2" x="0" y="0">Mobile apps with React Native</text>
+      <text class="r r3" x="0" y="0">APIs in PHP, CodeIgniter &amp; Node.js</text>
+      <text class="r r4" x="0" y="0">Desktop tools with Electron &amp; MCP</text>
+    </g>
+
+    <text class="sans tag in" x="0" y="262" style="animation-delay:.4s">Building fast interfaces and the APIs behind them.</text>
+  </g>
+
+  <!-- Right: terminal -->
+  <g transform="translate(720, 45)"><g class="in" style="animation-delay:.3s">
+    <rect width="420" height="232" rx="12" fill="#16161e" stroke="#2a2e45"/>
+    <circle cx="22" cy="20" r="6" fill="#f7768e"/>
+    <circle cx="42" cy="20" r="6" fill="#e0af68"/>
+    <circle cx="62" cy="20" r="6" fill="#9ece6a"/>
+    <text class="mono out" x="210" y="25" text-anchor="middle" style="font-size:12px">~/ruben</text>
+    <line x1="0" y1="40" x2="420" y2="40" stroke="#2a2e45"/>
+
+    <g class="mono" transform="translate(22, 68)">
+      <g class="line" style="animation-delay:.8s">
+        <text class="prompt" x="0" y="0">❯</text><text class="cmd" x="20" y="0">whoami</text>
+      </g>
+      <text class="out line" x="20" y="22" style="animation-delay:1.2s">fullstack developer</text>
+
+      <g class="line" style="animation-delay:1.8s">
+        <text class="prompt" x="0" y="52">❯</text><text class="cmd" x="20" y="52">cat now.txt</text>
+      </g>
+      <text class="out line" x="20" y="74" style="animation-delay:2.2s">building at <tspan class="hl">Renterus</tspan> since 2025</text>
+
+      <g class="line" style="animation-delay:2.8s">
+        <text class="prompt" x="0" y="104">❯</text><text class="cmd" x="20" y="104">ls ~/side-projects</text>
+      </g>
+      <text class="out line" x="20" y="126" style="animation-delay:3.2s">taskvia  notch-pet  chordia  quedi</text>
+
+      <g class="line" style="animation-delay:3.8s">
+        <text class="prompt" x="0" y="156">❯</text>
+        <rect class="caret" x="20" y="143" width="9" height="17" fill="#c0caf5"/>
+      </g>
+    </g>
+  </g></g>
+</svg>

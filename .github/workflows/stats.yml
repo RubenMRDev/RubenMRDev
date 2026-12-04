@@ -1,4 +1,4 @@
-name: Update GitHub stats card
+name: Update profile stats and snake
 
 on:
   schedule:
@@ -34,14 +34,24 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: node .github/scripts/stats.mjs ${{ github.repository_owner }}
 
+      - name: Generate contribution snake
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake.svg?color_snake=#bf91f3&color_dots=#1f2335,#2a4a6b,#3d6fa8,#70a5fd,#38bdae
+
+      - name: Move snake into assets
+        run: cp dist/snake.svg assets/snake.svg
+
       - name: Commit if changed
         run: |
-          if git diff --quiet -- assets/stats.svg; then
+          if [ -z "$(git status --porcelain -- assets)" ]; then
             echo "No changes."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/stats.svg
-          git commit -m "chore: update GitHub stats card"
+          git add assets/stats.svg assets/snake.svg
+          git commit -m "chore: update profile stats and snake"
           git push
