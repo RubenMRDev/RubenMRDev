@@ -80,16 +80,6 @@ Local-first budgeting: split your monthly income across categories, track expens
 </tr>
 </table>
 
-### 🧪 More things I've built
-
-| Project | What it is | Stack | |
-| :--- | :--- | :--- | :---: |
-| 🎯 **VALORANT Vault** | Explorer for the VALORANT API: agents, weapons, 1,300+ skins with video, maps and ranks, in 18 languages | `React` `Vite` | [Demo](https://valorant-vault-iota.vercel.app) · [Code](https://github.com/RubenMRDev/ValorantVault) |
-| 🔴 **Pokédex Field Guide** | An illustrated Pokédex shaped like the device itself: type charts, shiny, cries and evolutions | `React` `PokéAPI` | [Demo](https://pokedex-field-guide.vercel.app) · [Code](https://github.com/RubenMRDev/pokedex-field-guide) |
-| ⛏️ **TerraClicker** | Idle clicker with Terraria's progression, materials, bosses and events | `React` `TypeScript` | [Demo](https://terraclicker-eta.vercel.app) · [Code](https://github.com/RubenMRDev/terraclicker) |
-| 🦸 **My Hero Academia Wiki** | Character cards and gallery loaded from JSON | `JavaScript` `Bootstrap` | [Demo](https://mha-wiki.vercel.app/) · [Code](https://github.com/RubenMRDev/MHAWiki) |
-| 🎡 **Only One Escapes** | Wheel-of-doom browser game with story, animations and sound | `JavaScript` | [Demo](https://only-one-escapes-project.vercel.app/) · [Code](https://github.com/RubenMRDev/OnlyOneEscapes) |
-
 <br/>
 
 ## 🧰 Tech stack
